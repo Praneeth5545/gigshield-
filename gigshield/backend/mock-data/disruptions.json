@@ -1,0 +1,55 @@
+[
+  {
+    "city": "Coimbatore",
+    "event": "heavy_rain",
+    "duration": 2.5,
+    "affectedZones": ["Ukkadam", "Singanallur", "Gandhipuram"],
+    "severity": "high",
+    "rainfallMM": 78,
+    "sources": ["openweather_mock", "civic_feed_mock", "news_feed_mock"]
+  },
+  {
+    "city": "Coimbatore",
+    "event": "curfew",
+    "duration": 6.0,
+    "affectedZones": ["Gandhipuram", "RS Puram", "Peelamedu"],
+    "severity": "critical",
+    "sources": ["civic_feed_mock", "authority_alert_mock"]
+  },
+  {
+    "city": "Coimbatore",
+    "event": "strike",
+    "duration": 4.0,
+    "affectedZones": ["Saibaba Colony", "Ukkadam"],
+    "severity": "medium",
+    "sources": ["news_feed_mock", "civic_feed_mock"]
+  },
+  {
+    "city": "Coimbatore",
+    "event": "severe_pollution",
+    "duration": 3.0,
+    "affectedZones": ["Singanallur", "Peelamedu"],
+    "severity": "high",
+    "aqiLevel": 315,
+    "sources": ["aqi_api_mock", "civic_feed_mock"]
+  },
+  {
+    "city": "Coimbatore",
+    "event": "app_downtime",
+    "duration": 1.5,
+    "affectedZones": [],
+    "severity": "medium",
+    "platform": "Swiggy",
+    "downtimeMinutes": 90,
+    "sources": ["platform_api_mock"]
+  },
+  {
+    "city": "Coimbatore",
+    "event": "flood",
+    "duration": 5.0,
+    "affectedZones": ["Ukkadam", "Singanallur"],
+    "severity": "critical",
+    "rainfallMM": 180,
+    "sources": ["openweather_mock", "civic_feed_mock", "news_feed_mock"]
+  }
+]
